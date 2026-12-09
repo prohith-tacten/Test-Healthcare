@@ -1,0 +1,20 @@
+[
+  {
+    "allow_guest": 0,
+    "api_method": "",
+    "cron_format": "",
+    "disabled": 1,
+    "doctype": "Server Script",
+    "doctype_event": "Before Save",
+    "enable_rate_limit": 0,
+    "event_frequency": "All",
+    "idx": 0,
+    "module": "Custom Migrator",
+    "name": "MT Test Server Script",
+    "rate_limit_count": 5,
+    "rate_limit_seconds": 86400,
+    "reference_doctype": "Migrator Test Ticket",
+    "script": "# migrator test only, disabled\npass",
+    "script_type": "DocType Event"
+  }
+]

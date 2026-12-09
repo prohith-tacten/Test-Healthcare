@@ -1,0 +1,64 @@
+[
+  {
+    "doctype": "Workflow",
+    "document_type": "Migrator Test Ticket",
+    "enable_action_confirmation": 0,
+    "idx": 0,
+    "is_active": 0,
+    "name": "MT Test Workflow",
+    "override_status": 0,
+    "send_email_alert": 0,
+    "states": [
+      {
+        "allow_edit": "System Manager",
+        "avoid_status_override": 0,
+        "doc_status": "0",
+        "doctype": "Workflow Document State",
+        "evaluate_as_expression": 0,
+        "idx": 1,
+        "is_optional_state": 0,
+        "message": "",
+        "next_action_email_template": "",
+        "send_email": 1,
+        "state": "MT Pending",
+        "update_field": "",
+        "update_value": "",
+        "workflow_builder_id": ""
+      },
+      {
+        "allow_edit": "System Manager",
+        "avoid_status_override": 0,
+        "doc_status": "0",
+        "doctype": "Workflow Document State",
+        "evaluate_as_expression": 0,
+        "idx": 2,
+        "is_optional_state": 0,
+        "message": "",
+        "next_action_email_template": "",
+        "send_email": 1,
+        "state": "MT Done",
+        "update_field": "",
+        "update_value": "",
+        "workflow_builder_id": ""
+      }
+    ],
+    "transitions": [
+      {
+        "action": "MT Complete",
+        "allow_self_approval": 1,
+        "allowed": "System Manager",
+        "condition": "",
+        "doctype": "Workflow Transition",
+        "idx": 1,
+        "next_state": "MT Done",
+        "send_email_to_creator": 0,
+        "state": "MT Pending",
+        "transition_tasks": "",
+        "workflow_builder_id": ""
+      }
+    ],
+    "workflow_data": null,
+    "workflow_name": "MT Test Workflow",
+    "workflow_state_field": "workflow_state"
+  }
+]
