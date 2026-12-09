@@ -1,0 +1,12 @@
+[
+  {
+    "doctype": "Client Script",
+    "dt": "Migrator Test Ticket",
+    "enabled": 0,
+    "idx": 0,
+    "module": "Custom Migrator",
+    "name": "MT Test Client Script",
+    "script": "frappe.ui.form.on('Migrator Test Ticket', {\n\trefresh(frm) {\n\t\t// migrator test only, disabled\n\t}\n});",
+    "view": "Form"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "doctype": "Workflow State",
+    "icon": "",
+    "idx": 0,
+    "name": "MT Done",
+    "style": "Success",
+    "workflow_state_name": "MT Done"
+  },
+  {
+    "doctype": "Workflow State",
+    "icon": "octicon octicon-clock",
+    "idx": 0,
+    "name": "MT Pending",
+    "style": "Warning",
+    "workflow_state_name": "MT Pending"
+  }
+]
