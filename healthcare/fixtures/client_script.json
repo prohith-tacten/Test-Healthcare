@@ -8,5 +8,15 @@
     "name": "MT Test Client Script",
     "script": "frappe.ui.form.on('Migrator Test Ticket', {\n\trefresh(frm) {\n\t\t// migrator test only, disabled\n\t}\n});",
     "view": "Form"
+  },
+  {
+    "doctype": "Client Script",
+    "dt": "Potato Crisps Line",
+    "enabled": 1,
+    "idx": 0,
+    "module": "",
+    "name": "Potato Crisps Line - Work Order Button",
+    "script": "frappe.ui.form.on('Potato Crisps Line', {\n\trefresh(frm) {\n\t\tif (!frm.is_new()) {\n\t\t\tfrm.add_custom_button(__('Work Order'), () => {\n\t\t\t\tfrappe.new_doc('Work Order', { potato_crisps_line: frm.doc.name });\n\t\t\t});\n\t\t}\n\t}\n});",
+    "view": "Form"
   }
 ]
