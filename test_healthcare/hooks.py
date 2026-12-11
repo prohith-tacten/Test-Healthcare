@@ -1,7 +1,7 @@
 app_name = "test_healthcare"
 app_title = "Test Healthcare"
 app_publisher = "Tacten"
-app_description = "Test app that receives Custom Migrator promotions"
+app_description = "This repository is created for testing the Custom Migrator integration."
 app_email = ""
 app_license = "mit"
 

@@ -1,6 +1,6 @@
 [project]
 name = "test_healthcare"
-description = "Test app that receives Custom Migrator promotions"
+description = "This repository is created for testing the Custom Migrator integration."
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
