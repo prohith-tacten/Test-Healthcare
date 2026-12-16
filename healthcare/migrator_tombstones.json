@@ -1,0 +1,14 @@
+[
+  {
+    "doctype": "Custom Field",
+    "hash": "b532a1169d6cd0226da67fbbede7328aca26b001de20a17dc9377c1c210542b4",
+    "hash_algo": "semantic-1",
+    "hash_of": "repo",
+    "module": "Healthcare",
+    "name": "Migrator Test Ticket-workflow_state",
+    "reason": null,
+    "removed_by": "prohith@tacten.co",
+    "removed_from": "rohith.zimplify.cloud",
+    "removed_on": "2026-12-16 18:06:56.089668"
+  }
+]
