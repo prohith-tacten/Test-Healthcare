@@ -16,5 +16,23 @@
     "reference_doctype": "Migrator Test Ticket",
     "script": "# migrator test only, disabled\npass",
     "script_type": "DocType Event"
+  },
+  {
+    "allow_guest": 0,
+    "api_method": "",
+    "cron_format": "",
+    "disabled": 0,
+    "doctype": "Server Script",
+    "doctype_event": "Before Submit",
+    "enable_rate_limit": 0,
+    "event_frequency": "All",
+    "idx": 0,
+    "module": "",
+    "name": "CJC Line Clearance Gate",
+    "rate_limit_count": 5,
+    "rate_limit_seconds": 86400,
+    "reference_doctype": "Custom Job Card",
+    "script": "if doc.line_clearance_required:\n\tcleared = frappe.db.count(\"Line Clearance\", {\"status\": \"Cleared\", \"workstation\": doc.workstation, \"operation\": doc.operation, \"item_code\": doc.item_code})\n\tif not cleared:\n\t\tfrappe.throw(_(\"Line Clearance is required before submitting this Custom Job Card for operation \") + doc.operation + _(\" on workstation \") + doc.workstation + _(\". Raise a Line Clearance and mark all checkpoints OK.\"))\n",
+    "script_type": "DocType Event"
   }
 ]
