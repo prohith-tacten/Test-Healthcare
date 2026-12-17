@@ -1,0 +1,12 @@
+[
+  {
+    "doctype": "Client Script",
+    "dt": "Supplier",
+    "enabled": 1,
+    "idx": 0,
+    "module": "",
+    "name": "CM Script Skipped",
+    "script": "frappe.ui.form.on('Supplier', {\n\trefresh(frm) {\n\t\t// CM Script Skipped: no-op test script for the migrator push check\n\t}\n});",
+    "view": "Form"
+  }
+]
