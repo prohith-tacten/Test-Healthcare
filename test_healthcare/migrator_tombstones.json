@@ -1,0 +1,38 @@
+[
+  {
+    "doctype": "Custom Field",
+    "hash": "9782aeda03e906fcde4113877f2c7fed5549f544fecc48c7d84993df4117bb4c",
+    "hash_algo": "semantic-1",
+    "hash_of": "repo",
+    "module": "Test Healthcare",
+    "name": "Address-cm_migrate_label",
+    "reason": "TESTING",
+    "removed_by": "prohith@tacten.co",
+    "removed_from": "rohith.zimplify.cloud",
+    "removed_on": "2026-12-17 15:27:07.432686"
+  },
+  {
+    "doctype": "Custom Field",
+    "hash": "0e7c808693c71db15a24ec6c9b1103b3dc99212b156dd91f63f10af52bce9e8d",
+    "hash_algo": "semantic-1",
+    "hash_of": "repo",
+    "module": "Test Healthcare",
+    "name": "Supplier-cm_migrate_label",
+    "reason": "TESTING",
+    "removed_by": "prohith@tacten.co",
+    "removed_from": "rohith.zimplify.cloud",
+    "removed_on": "2026-12-17 15:27:07.432686"
+  },
+  {
+    "doctype": "Custom Field",
+    "hash": "b2deda6caa6543698a6687589ac61366d82cde6686f5535ba9c64d11480531ac",
+    "hash_algo": "semantic-1",
+    "hash_of": "repo",
+    "module": "Test Healthcare",
+    "name": "Supplier-cm_never_arrived",
+    "reason": "TESTING",
+    "removed_by": "prohith@tacten.co",
+    "removed_from": "rohith.zimplify.cloud",
+    "removed_on": "2026-12-17 15:27:07.432686"
+  }
+]
