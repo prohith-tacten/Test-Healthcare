@@ -1,0 +1,51 @@
+[
+  {
+    "attach_files": "",
+    "attach_print": 0,
+    "channel": "Email",
+    "condition": "",
+    "condition_type": "Python",
+    "date_changed": "",
+    "datetime_changed": "",
+    "datetime_last_run": null,
+    "days_in_advance": 0,
+    "doctype": "Notification",
+    "document_type": "Supplier",
+    "email_template": "",
+    "enabled": 1,
+    "event": "New",
+    "filters": "",
+    "from_attach_field": "",
+    "idx": 0,
+    "is_recurring_appointment": 0,
+    "is_standard": 0,
+    "message": "Add your message here",
+    "message_type": "Markdown",
+    "method": "",
+    "minutes_offset": 0,
+    "module": "",
+    "name": "CM Role Notice",
+    "notification_type": "Alert",
+    "print_format": "",
+    "property_value": "",
+    "recipients": [
+      {
+        "bcc": "",
+        "cc": "",
+        "condition": "",
+        "doctype": "Notification Recipient",
+        "idx": 1,
+        "receiver_by_document_field": "",
+        "receiver_by_role": "Purchase User"
+      }
+    ],
+    "send_system_notification": 0,
+    "send_to_all_assignees": 0,
+    "sender": "",
+    "sender_email": "",
+    "set_property_after_alert": "",
+    "slack_webhook_url": "",
+    "subject": "CM Role Notice",
+    "value_changed": ""
+  }
+]
