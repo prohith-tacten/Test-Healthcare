@@ -130,6 +130,37 @@
   "custom_perms": [],
   "doctype": "Supplier",
   "links": [],
-  "property_setters": [],
+  "property_setters": [
+    {
+      "default_value": "",
+      "doc_type": "Supplier",
+      "doctype": "Property Setter",
+      "doctype_or_field": "DocField",
+      "field_name": "website",
+      "idx": 0,
+      "is_system_generated": 0,
+      "module": "Test Healthcare",
+      "name": "Supplier-website-reqd",
+      "property": "reqd",
+      "property_type": "Check",
+      "row_name": "",
+      "value": "1"
+    },
+    {
+      "default_value": "",
+      "doc_type": "Supplier",
+      "doctype": "Property Setter",
+      "doctype_or_field": "DocField",
+      "field_name": "website",
+      "idx": 0,
+      "is_system_generated": 0,
+      "module": "Test Healthcare",
+      "name": "Supplier-website-label",
+      "property": "label",
+      "property_type": "Data",
+      "row_name": "",
+      "value": "CM Website Label"
+    }
+  ],
   "sync_on_migrate": 1
 }
